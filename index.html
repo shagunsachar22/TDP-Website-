@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Deliberate Pause — The mental game for founders</title>
+
+  <meta name="description" content="The mental game for founders. Sourced from spiritual practice. Proven by sports. A playbook of three-minute protocols translated from elite sport into the founder's day." />
+  <meta name="author" content="Avi Agarwal" />
+  <link rel="canonical" href="https://thedeliberatepause.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thedeliberatepause.com/" />
+  <meta property="og:title" content="The Deliberate Pause — The mental game for founders" />
+  <meta property="og:description" content="Sourced from spiritual practice. Proven by sports. A playbook for founders." />
+  <meta property="og:image" content="https://thedeliberatepause.com/og.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Deliberate Pause — The mental game for founders" />
+  <meta name="twitter:description" content="Sourced from spiritual practice. Proven by sports." />
+  <meta name="twitter:image" content="https://thedeliberatepause.com/og.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org structured data — homepage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://thedeliberatepause.com/#website",
+        "url": "https://thedeliberatepause.com/",
+        "name": "The Deliberate Pause",
+        "description": "The mental game for founders. Sourced from spiritual practice. Proven by sports.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://thedeliberatepause.com/#org",
+        "name": "The Deliberate Pause",
+        "url": "https://thedeliberatepause.com/",
+        "founder": { "@id": "https://thedeliberatepause.com/#avi" },
+        "description": "Founder psychology platform delivering three-minute protocols, drawn from spiritual practice and proven by elite sport, translated for the founder's day."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://thedeliberatepause.com/#avi",
+        "name": "Avi Agarwal",
+        "jobTitle": "Founder, The Deliberate Pause",
+        "description": "Co-founder of CreditVidya (acquired by CRED). Now building The Deliberate Pause, the mental game for founders.",
+        "knowsAbout": [
+          "Founder psychology",
+          "Performance under pressure",
+          "Mindfulness in elite sport",
+          "Vipassana",
+          "Phil Jackson coaching philosophy"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ---------------------------------------------------
+       DESIGN TOKENS
+       Adjust here, propagate everywhere.
+    --------------------------------------------------- */
+    :root {
+      /* Color */
+      --color-charcoal: #1A1A1A;
+      --color-cream: #F5F0EB;
+      --color-beige: #EDE6DA;
+      --color-amber: #C4873A;     /* highlight accent */
+      --color-terracotta: #B8694A; /* CTA */
+      --color-terracotta-hover: #A35A3D;
+      --color-text-primary: #1A1A1A;
+      --color-text-secondary: #4A4A4A;
+      --color-text-muted: #6E6E6E;
+      --color-border: #D9D2C5;
+
+      /* Type */
+      --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+      /* Layout */
+      --max-width: 1280px;
+      --gutter: 24px;
+      --section-pad-y: 120px;
+      --section-pad-y-mobile: 72px;
+
+      /* Motion */
+      --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    /* ---------------------------------------------------
+       RESET + BASE
+    --------------------------------------------------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--color-text-primary);
+      background: var(--color-cream);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    img, video { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Container */
+    .wrap { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--gutter); }
+
+    /* Section paddings */
+    section { padding-top: var(--section-pad-y); padding-bottom: var(--section-pad-y); }
+    @media (max-width: 768px) {
+      section { padding-top: var(--section-pad-y-mobile); padding-bottom: var(--section-pad-y-mobile); }
+    }
+
+    /* Section label (small caps eyebrow) */
+    .section-label {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin: 0 0 24px;
+      display: inline-block;
+    }
+    .section-label .num {
+      color: var(--color-amber);
+      margin-right: 8px;
+    }
+
+    /* Headings */
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin: 0 0 24px;
+    }
+    h1 { font-size: clamp(40px, 6vw, 80px); }
+    h2 { font-size: clamp(32px, 4.5vw, 56px); }
+    h3 { font-size: clamp(24px, 2.5vw, 32px); }
+    h4 { font-size: clamp(18px, 2vw, 22px); }
+
+    .lead { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; color: var(--color-text-secondary); max-width: 720px; }
+    .highlight { color: var(--color-amber); font-style: italic; }
+
+    /* CTA Button */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--color-terracotta);
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 500;
+      padding: 14px 24px;
+      border-radius: 4px;
+      transition: background 0.2s var(--ease), transform 0.2s var(--ease);
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--color-terracotta-hover); transform: translateY(-1px); }
+    .btn .arrow { transition: transform 0.2s var(--ease); }
+    .btn:hover .arrow { transform: translateX(3px); }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--color-text-primary);
+      border: 1px solid var(--color-border);
+    }
+    .btn-ghost:hover { background: var(--color-beige); }
+
+    /* ---------------------------------------------------
+       NAV
+    --------------------------------------------------- */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245, 240, 235, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px var(--gutter);
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .nav-logo {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--color-text-secondary); transition: color 0.15s var(--ease); }
+    .nav-links a:hover { color: var(--color-text-primary); }
+    .nav-cta { font-size: 14px; padding: 10px 18px; }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+    }
+
+    /* ---------------------------------------------------
+       HERO
+    --------------------------------------------------- */
+    .hero {
+      position: relative;
+      padding: 120px 0 140px;
+      background: var(--color-cream);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-headline {
+      font-size: clamp(44px, 7vw, 96px);
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      margin: 16px 0 32px;
+      max-width: 1100px;
+    }
+    .hero-headline .source { color: var(--color-amber); font-style: italic; }
+    .hero-sub {
+      font-size: clamp(18px, 1.5vw, 22px);
+      line-height: 1.5;
+      color: var(--color-text-secondary);
+      max-width: 620px;
+      margin: 0 0 40px;
+    }
+    .hero-cta-row { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-image-slot {
+      margin-top: 80px;
+      aspect-ratio: 16 / 9;
+      background: var(--color-beige);
+      border: 1px dashed var(--color-border);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text-muted);
+      font-size: 14px;
+      font-family: var(--font-sans);
+    }
+    @media (max-width: 768px) {
+      .hero { padding: 64px 0 80px; }
+      .hero-image-slot { aspect-ratio: 2 / 3; margin-top: 48px; }
+    }
+
+    /* ---------------------------------------------------
+       PAIN POINTS
+    --------------------------------------------------- */
+    .pain {
+      background: var(--color-cream);
+      border-top: 1px solid var(--color-border);
+    }
+    .pain h2 { max-width: 900px; margin-bottom: 56px; }
+    .pain-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px 56px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-width: 960px;
+    }
+    .pain-list li {
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--color-text-secondary);
+      padding-left: 36px;
+      position: relative;
+    }
+    .pain-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 20px;
+      height: 1px;
+      background: var(--color-amber);
+    }
+    @media (max-width: 768px) {
+      .pain-list { grid-template-columns: 1fr; }
+    }
+
+    /* ---------------------------------------------------
+       AVI INTRO
+    --------------------------------------------------- */
+    .avi-intro {
+      background: var(--color-beige);
+    }
+    .avi-intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .avi-portrait-slot {
+      aspect-ratio: 4 / 5;
+      background: var(--color-cream);
+      border: 1px dashed var(--color-border);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text-muted);
+      font-size: 13px;
+    }
+    .avi-intro p {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 2.4vw, 32px);
+      line-height: 1.4;
+      color: var(--color-text-primary);
+      margin: 0 0 24px;
+    }
+    .avi-intro .signature {
+      font-family: var(--font-sans);
+      font-size: 14px;
+      color: var(--color-text-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    @media (max-width: 768px) {
+      .avi-intro-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    /* ---------------------------------------------------
+       LOGO BAR
+    --------------------------------------------------- */
+    .logo-bar {
+      background: var(--color-cream);
+      padding-top: 80px;
+      padding-bottom: 80px;
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .logo-bar .label {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .logo-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 56px;
+      flex-wrap: wrap;
+      opacity: 0.6;
+    }
+    .logo-slot {
+      width: 140px;
+      height: 36px;
+      background: transparent;
+      border: 1px dashed var(--color-border);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text-muted);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* ---------------------------------------------------
+       THE PAUSE SECTION
+    --------------------------------------------------- */
+    .pause-section {
+      background: var(--color-charcoal);
+      color: var(--color-cream);
+    }
+    .pause-section .section-label { color: rgba(245, 240, 235, 0.55); }
+    .pause-section .section-label .num { color: var(--color-amber); }
+    .pause-section h2 { color: var(--color-cream); max-width: 900px; }
+    .pause-section h2 em { color: var(--color-amber); font-style: italic; }
+    .pause-section .lead { color: rgba(245, 240, 235, 0.75); }
+
+    /* The Chain visual */
+    .chain {
+      margin: 64px 0 80px;
+      padding: 32px 0;
+    }
+    .chain-svg { width: 100%; height: auto; max-width: 1200px; }
+
+    /* Protocol cards */
+    .protocol-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .protocol-card {
+      background: rgba(245, 240, 235, 0.04);
+      border: 1px solid rgba(245, 240, 235, 0.12);
+      border-radius: 8px;
+      padding: 32px 28px;
+      transition: background 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+    .protocol-card:hover {
+      background: rgba(245, 240, 235, 0.07);
+      border-color: rgba(196, 135, 58, 0.4);
+    }
+    .protocol-card .source {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-amber);
+      margin-bottom: 16px;
+    }
+    .protocol-card h4 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      color: var(--color-cream);
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
+    }
+    .protocol-card p {
+      font-size: 14px;
+      line-height: 1.55;
+      color: rgba(245, 240, 235, 0.7);
+      margin: 0;
+    }
+    @media (max-width: 1024px) {
+      .protocol-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .protocol-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ---------------------------------------------------
+       FEATURED ESSAYS
+    --------------------------------------------------- */
+    .essays { background: var(--color-cream); }
+    .essays-header {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      margin-bottom: 48px;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .essay-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    .essay-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .essay-thumb {
+      aspect-ratio: 1 / 1;
+      background: var(--color-beige);
+      border-radius: 6px;
+      border: 1px solid var(--color-border);
+      overflow: hidden;
+    }
+    .essay-meta {
+      display: flex;
+      gap: 12px;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+    }
+    .essay-tag { color: var(--color-amber); font-weight: 500; }
+    .essay-card h3 {
+      font-size: 22px;
+      margin: 0;
+      line-height: 1.25;
+    }
+    .essay-card p {
+      font-size: 15px;
+      color: var(--color-text-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+    @media (max-width: 900px) {
+      .essay-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ---------------------------------------------------
+       TESTIMONIALS
+    --------------------------------------------------- */
+    .testimonials {
+      background: var(--color-beige);
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      margin-top: 48px;
+    }
+    .testimonial {
+      background: var(--color-cream);
+      border-radius: 6px;
+      padding: 36px 32px;
+      border: 1px solid var(--color-border);
+    }
+    .testimonial blockquote {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      line-height: 1.5;
+      color: var(--color-text-primary);
+      font-style: italic;
+      margin: 0 0 24px;
+      padding-left: 16px;
+      border-left: 2px solid var(--color-amber);
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .testimonial-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--color-beige);
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--color-text-muted);
+    }
+    .testimonial-author .name { font-weight: 600; font-size: 15px; }
+    .testimonial-author .role { font-size: 13px; color: var(--color-text-muted); }
+    @media (max-width: 768px) {
+      .testimonial-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ---------------------------------------------------
+       WHAT IT IS / ISN'T
+    --------------------------------------------------- */
+    .what-tdp {
+      background: var(--color-cream);
+    }
+    .what-tdp h2 { max-width: 900px; }
+    .what-tdp .pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      margin-top: 56px;
+    }
+    .what-tdp h4 {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin: 0 0 16px;
+    }
+    .what-tdp ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.5;
+      color: var(--color-text-primary);
+    }
+    .what-tdp ul li { padding: 8px 0; }
+    .what-tdp .closing {
+      margin-top: 56px;
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3vw, 40px);
+      font-style: italic;
+      color: var(--color-amber);
+      letter-spacing: -0.02em;
+    }
+    @media (max-width: 768px) {
+      .what-tdp .pillars { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    /* ---------------------------------------------------
+       AVI BIO / JOURNEY
+    --------------------------------------------------- */
+    .avi-bio {
+      background: var(--color-charcoal);
+      color: var(--color-cream);
+    }
+    .avi-bio .section-label { color: rgba(245, 240, 235, 0.55); }
+    .avi-bio .section-label .num { color: var(--color-amber); }
+    .avi-bio h2 { color: var(--color-cream); }
+
+    .journey {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 64px;
+    }
+    .journey-beat {
+      background: rgba(245, 240, 235, 0.04);
+      border: 1px solid rgba(245, 240, 235, 0.12);
+      border-radius: 8px;
+      padding: 36px 32px;
+    }
+    .journey-beat .stage {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-amber);
+      margin-bottom: 20px;
+    }
+    .journey-beat h4 {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      color: var(--color-cream);
+      margin: 0 0 16px;
+      letter-spacing: -0.01em;
+    }
+    .journey-beat p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: rgba(245, 240, 235, 0.7);
+      margin: 0;
+    }
+    @media (max-width: 900px) {
+      .journey { grid-template-columns: 1fr; }
+    }
+
+    /* ---------------------------------------------------
+       NEWSLETTER FOOTER
+    --------------------------------------------------- */
+    .newsletter {
+      background: var(--color-cream);
+      border-top: 1px solid var(--color-border);
+      padding: 100px 0 48px;
+    }
+    .newsletter-card {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .newsletter h2 { margin-bottom: 16px; }
+    .newsletter .schedule {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-amber);
+      margin-bottom: 16px;
+    }
+    .newsletter .lead { margin: 0 auto 32px; }
+    .newsletter-form {
+      display: flex;
+      gap: 12px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .newsletter-form input[type="email"] {
+      flex: 1;
+      padding: 14px 16px;
+      border: 1px solid var(--color-border);
+      border-radius: 4px;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      background: #fff;
+    }
+    .newsletter-form input[type="email"]:focus {
+      outline: none;
+      border-color: var(--color-amber);
+    }
+    .footer-meta {
+      max-width: var(--max-width);
+      margin: 80px auto 0;
+      padding: 32px var(--gutter) 0;
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--color-text-muted);
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    @media (max-width: 600px) {
+      .newsletter-form { flex-direction: column; }
+    }
+
+    /* ---------------------------------------------------
+       UTILITIES
+    --------------------------------------------------- */
+    .visually-hidden {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0);
+      white-space: nowrap; border: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================
+       NAV
+  ====================================================== -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="The Deliberate Pause home">The Deliberate Pause</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/read">Read</a></li>
+          <li><a href="/pause">The Pause</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </nav>
+      <a href="#newsletter" class="btn nav-cta">Send me the Pause Playbook <span class="arrow">→</span></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================================================
+         HERO
+    ====================================================== -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">01</span> The Mental Game</span>
+        <h1 id="hero-headline" class="hero-headline">
+          The mental game for founders. <br />
+          <span class="source">Sourced from spiritual practice. Proven by sports.</span>
+        </h1>
+        <p class="hero-sub">
+          The Pause. Three minutes, on protocol, before the moments that matter. Drawn from contemplative wisdom, proven for thirty years in championship sport, translated into the founder's day.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#newsletter" class="btn">Send me the Pause Playbook <span class="arrow">→</span></a>
+          <a href="/read" class="btn btn-ghost">Read the essays</a>
+        </div>
+
+        <!-- Hero image / video slot -->
+        <div class="hero-image-slot" role="img" aria-label="Hero image placeholder — 1920x1080 desktop / 780x1170 mobile">
+          [ Hero image / video slot — 1920x1080 ]
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         PAIN POINTS — what it costs
+    ====================================================== -->
+    <section class="pain" aria-labelledby="pain-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">02</span> What it costs</span>
+        <h2 id="pain-headline">You shouldn't have to break to build.</h2>
+        <p class="lead">The trade-off is a lie. The years founders are losing — health, family, self, peace — were never the price of winning. Founders are paying a tax they don't owe.</p>
+
+        <ul class="pain-list" style="margin-top: 56px;">
+          <li>Self-worth fused to output. Every market signal becomes a verdict on you.</li>
+          <li>Relationships starved. Spouse, co-founder, parents, old friends — performing replaces presence.</li>
+          <li>Body breaks first. Sleep, nervous system, eventually the system itself.</li>
+          <li>Decisions made from fear. Reactive, image-protective, slow to recover.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         AVI INTRO
+    ====================================================== -->
+    <section class="avi-intro" aria-labelledby="avi-intro-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">03</span> Who's behind this</span>
+        <div class="avi-intro-grid">
+          <div class="avi-portrait-slot" role="img" aria-label="Portrait of Avi Agarwal — 800x1000">
+            [ Avi portrait — 800x1000 ]
+          </div>
+          <div>
+            <h2 id="avi-intro-headline" class="visually-hidden">A note from Avi</h2>
+            <p>Ambition and spirituality aren't opposites. Spirituality isn't found in the mountains. It's found in the daily work.</p>
+            <p>Presence, stillness, dropping the ego — they're how excellence gets built. Better decisions. Better leaders. Better humans.</p>
+            <p class="signature">Avi Agarwal · Founder</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         LOGO BAR — read by founders / backed by
+    ====================================================== -->
+    <section class="logo-bar" aria-label="Press and supporters">
+      <div class="wrap">
+        <div class="label">
+          <span class="section-label"><span class="num">04</span> Read by founders · Backed by</span>
+        </div>
+        <div class="logo-strip" aria-hidden="true">
+          <div class="logo-slot">Logo 1</div>
+          <div class="logo-slot">Logo 2</div>
+          <div class="logo-slot">Logo 3</div>
+          <div class="logo-slot">Logo 4</div>
+          <div class="logo-slot">Logo 5</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         THE PAUSE — mechanism + 4 protocol cards (display only)
+    ====================================================== -->
+    <section class="pause-section" aria-labelledby="pause-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">05</span> The Pause</span>
+        <h2 id="pause-headline">Three minutes. <em>On protocol.</em> Before the moments that matter.</h2>
+        <p class="lead">The modality is interchangeable. Breath. Movement. Journal. Sit. The Chain is not.</p>
+
+        <!-- The Chain — inline SVG mechanism -->
+        <div class="chain" role="img" aria-label="The Chain: Modality leads to physiological space, which leads to cognitive clarity, which leads to better decisions under pressure, which leads to sustained ambition without suffering.">
+          <svg class="chain-svg" viewBox="0 0 1200 140" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+                <path d="M0,0 L10,5 L0,10 Z" fill="#C4873A"/>
+              </marker>
+            </defs>
+            <g font-family="Fraunces, Georgia, serif" font-size="15" fill="#F5F0EB" text-anchor="middle">
+              <!-- Nodes -->
+              <g>
+                <circle cx="80" cy="70" r="36" fill="none" stroke="#C4873A" stroke-width="1.5"/>
+                <text x="80" y="74">Modality</text>
+              </g>
+              <g>
+                <circle cx="320" cy="70" r="44" fill="none" stroke="#C4873A" stroke-width="1.5"/>
+                <text x="320" y="66">Physiological</text>
+                <text x="320" y="84">space</text>
+              </g>
+              <g>
+                <circle cx="600" cy="70" r="44" fill="none" stroke="#C4873A" stroke-width="1.5"/>
+                <text x="600" y="66">Cognitive</text>
+                <text x="600" y="84">clarity</text>
+              </g>
+              <g>
+                <circle cx="880" cy="70" r="50" fill="none" stroke="#C4873A" stroke-width="1.5"/>
+                <text x="880" y="62">Better decision</text>
+                <text x="880" y="80">under pressure</text>
+              </g>
+              <g>
+                <circle cx="1130" cy="70" r="56" fill="none" stroke="#C4873A" stroke-width="1.5"/>
+                <text x="1130" y="58">Sustained</text>
+                <text x="1130" y="74">ambition,</text>
+                <text x="1130" y="90">no suffering</text>
+              </g>
+              <!-- Arrows -->
+              <g stroke="#C4873A" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+                <line x1="120" y1="70" x2="270" y2="70"/>
+                <line x1="370" y1="70" x2="550" y2="70"/>
+                <line x1="650" y1="70" x2="830" y2="70"/>
+                <line x1="935" y1="70" x2="1070" y2="70"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Protocol cards (display only for v1) -->
+        <div class="protocol-grid">
+          <article class="protocol-card">
+            <div class="source">From Tennis</div>
+            <h4>Federer Reset</h4>
+            <p>The 16-second pause between points he uses to drop the last shot, regulate the nervous system, and arrive at the next moment clean.</p>
+          </article>
+          <article class="protocol-card">
+            <div class="source">From Basketball</div>
+            <h4>Jackson Triangle</h4>
+            <p>Phil Jackson's three-corner check. Body. Breath. Intent. Run it before every meeting that has a decision attached.</p>
+          </article>
+          <article class="protocol-card">
+            <div class="source">From Golf</div>
+            <h4>Think Box / Play Box</h4>
+            <p>Vision54's two-zone protocol. Think behind the ball. Step in and play. Stops second-guessing in the act.</p>
+          </article>
+          <article class="protocol-card">
+            <div class="source">From Neuroscience</div>
+            <h4>90-Second Recovery</h4>
+            <p>Jill Bolte Taylor's window. The chemistry of an emotion clears in 90 seconds if you let it. Most founders re-trigger it instead.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         FEATURED ESSAYS
+    ====================================================== -->
+    <section class="essays" aria-labelledby="essays-headline">
+      <div class="wrap">
+        <div class="essays-header">
+          <div>
+            <span class="section-label"><span class="num">06</span> Read</span>
+            <h2 id="essays-headline">Essays from the practice.</h2>
+          </div>
+          <a href="/read" class="btn btn-ghost">All essays <span class="arrow">→</span></a>
+        </div>
+        <div class="essay-grid">
+          <article class="essay-card">
+            <a href="#" aria-label="Read essay">
+              <div class="essay-thumb" role="img" aria-label="Essay thumbnail — 400x400"></div>
+            </a>
+            <div class="essay-meta">
+              <span class="essay-tag">Essay</span>
+              <span>6 min read</span>
+            </div>
+            <h3><a href="#">The pause is not retreat. It is the offensive weapon.</a></h3>
+            <p>Why elite athletes built their careers on stillness, and what it means for the founder's day.</p>
+          </article>
+          <article class="essay-card">
+            <a href="#" aria-label="Read essay">
+              <div class="essay-thumb" role="img" aria-label="Essay thumbnail — 400x400"></div>
+            </a>
+            <div class="essay-meta">
+              <span class="essay-tag">Story</span>
+              <span>9 min read</span>
+            </div>
+            <h3><a href="#">Selling shoes in Kathmandu, Wall Street, and the year my body broke.</a></h3>
+            <p>A short version of how I got here, and what the slipped disc and the stroke actually taught me.</p>
+          </article>
+          <article class="essay-card">
+            <a href="#" aria-label="Read essay">
+              <div class="essay-thumb" role="img" aria-label="Essay thumbnail — 400x400"></div>
+            </a>
+            <div class="essay-meta">
+              <span class="essay-tag">Tool</span>
+              <span>4 min read</span>
+            </div>
+            <h3><a href="#">The Chain: a founder's mental sequence under pressure.</a></h3>
+            <p>Modality. Space. Clarity. Better decision. Sustained ambition. The five-link mechanism we run on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         TESTIMONIALS
+    ====================================================== -->
+    <section class="testimonials" aria-labelledby="testimonials-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">07</span> In practice</span>
+        <h2 id="testimonials-headline">From founders running the protocols.</h2>
+        <div class="testimonial-grid">
+          <article class="testimonial">
+            <blockquote>[Real testimonial copy from a founder using a TDP protocol — 1 to 3 sentences.]</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">FN</div>
+              <div>
+                <div class="name">Founder Name</div>
+                <div class="role">Co-founder, Company · Sector</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote>[Real testimonial copy from a founder using a TDP protocol — 1 to 3 sentences.]</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">FN</div>
+              <div>
+                <div class="name">Founder Name</div>
+                <div class="role">Co-founder, Company · Sector</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote>[Real testimonial copy from a founder using a TDP protocol — 1 to 3 sentences.]</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">FN</div>
+              <div>
+                <div class="name">Founder Name</div>
+                <div class="role">Co-founder, Company · Sector</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote>[Real testimonial copy from a founder using a TDP protocol — 1 to 3 sentences.]</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">FN</div>
+              <div>
+                <div class="name">Founder Name</div>
+                <div class="role">Co-founder, Company · Sector</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         WHAT TDP IS / ISN'T
+    ====================================================== -->
+    <section class="what-tdp" aria-labelledby="what-tdp-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">08</span> What TDP is, and isn't</span>
+        <h2 id="what-tdp-headline">A playbook. A practice. A pause.</h2>
+
+        <div class="pillars">
+          <div>
+            <h4>Not</h4>
+            <ul>
+              <li>Not a meditation app.</li>
+              <li>Not a coaching firm.</li>
+              <li>Not a wellness brand.</li>
+              <li>Not a retreat.</li>
+              <li>Not therapy. Not a search for meaning.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Yes</h4>
+            <ul>
+              <li>A weekly newsletter.</li>
+              <li>The Pause Playbook.</li>
+              <li>Long-form essays.</li>
+              <li>Three-minute protocols indexed to founder moments.</li>
+              <li>Eventually, a cohort. A community. A book.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="closing">Win the game. Keep the years. Pause.</p>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         AVI BIO — three-beat journey
+    ====================================================== -->
+    <section class="avi-bio" aria-labelledby="avi-bio-headline">
+      <div class="wrap">
+        <span class="section-label"><span class="num">09</span> The story</span>
+        <h2 id="avi-bio-headline">Building. Breaking. Re-building.</h2>
+        <p class="lead">From selling shoes on the streets of Kathmandu, to Wall Street, to co-founding CreditVidya in India and selling it to CRED. Then a slipped disc. Then a stroke. Then the rebuild.</p>
+
+        <div class="journey">
+          <article class="journey-beat">
+            <div class="stage">Building</div>
+            <h4>Wall Street to CreditVidya.</h4>
+            <p>Co-founded CreditVidya. Built it to 740 people. Sold it to CRED. The classic arc, run hard.</p>
+          </article>
+          <article class="journey-beat">
+            <div class="stage">Breaking</div>
+            <h4>The body went first.</h4>
+            <p>Slipped disc, then a stroke. The trade-off I had been quietly making came due all at once.</p>
+          </article>
+          <article class="journey-beat">
+            <div class="stage">Re-building</div>
+            <h4>Phil Jackson's playbook, applied.</h4>
+            <p>Vipassana. Patanjali's Yoga Sutras. Jackson's pages. A new operating system, built inside the work, not outside it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         NEWSLETTER + FOOTER
+    ====================================================== -->
+    <section id="newsletter" class="newsletter" aria-labelledby="newsletter-headline">
+      <div class="wrap">
+        <div class="newsletter-card">
+          <span class="schedule">Every Monday · 11:11 AM IST</span>
+          <h2 id="newsletter-headline">Send me the Pause Playbook.</h2>
+          <p class="lead">A three-minute drill, every Monday, indexed to a founder moment. Plus the playbook, free, on signup.</p>
+          <!-- Form will be wired to ConvertKit. action + tags TBD. -->
+          <form class="newsletter-form" action="#" method="post" data-source="homepage-footer">
+            <label for="email" class="visually-hidden">Email address</label>
+            <input type="email" id="email" name="email_address" placeholder="you@founder.com" required />
+            <button type="submit" class="btn">Send the Playbook <span class="arrow">→</span></button>
+          </form>
+        </div>
+
+        <div class="footer-meta">
+          <div>© <span id="year">2026</span> The Deliberate Pause</div>
+          <ul class="footer-links">
+            <li><a href="/read">Read</a></li>
+            <li><a href="/pause">The Pause</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="https://twitter.com/" rel="noopener">X</a></li>
+            <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Year auto-update — only JS on the page, intentionally tiny. -->
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>
